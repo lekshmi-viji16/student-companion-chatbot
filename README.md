@@ -25,3 +25,9 @@ The current prototype has limited document-handling capabilities. Uploading and 
 
 ## Project Status
 Prototype – Further development planned.
+
+## Live Chatbot Demo
+
+Try the Student Companion chatbot here:
+
+[Open Student Companion Chatbot](https://cdn.botpress.cloud/webchat/v5.0/shareable.html?configUrl=https://files.bpcontent.cloud/2026/09/17/06/20260917060151-HH9OCZUO.json)
